@@ -1,0 +1,11 @@
+# Tes compétences, regroupées par catégorie — ajoute / retire ce que tu veux
+- category: Renseignement & analyse
+  items: [Cycle du renseignement, OSINT, MITRE ATT&CK, Diamond Model, Rédaction de rapports]
+- category: Sécurité opérationnelle
+  items: [SOC, Analyse de logs, SIEM, Réponse aux incidents]
+- category: Outils
+  items: [MISP, OpenCTI, VirusTotal, Wireshark]
+- category: Technique
+  items: [Linux, Python, Réseaux TCP/IP]
+- category: Langues
+  items: [Français, Anglais]

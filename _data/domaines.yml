@@ -1,0 +1,13 @@
+# Cartes "Ce qui m'intéresse" de la page d'accueil — modifie librement
+- icon: "◎"
+  title: Cyber Threat Intelligence
+  text: Transformer des données éparses sur les menaces en renseignement utile à la décision.
+- icon: "⌕"
+  title: OSINT
+  text: Collecter et recouper des informations en sources ouvertes sur les acteurs et leurs infrastructures.
+- icon: "⚑"
+  title: Threat Hunting
+  text: Rechercher de façon proactive les traces d'activité malveillante avant qu'elles ne deviennent des incidents.
+- icon: "⛨"
+  title: Réponse aux incidents
+  text: Comprendre comment SOC, CERT et CSIRT s'appuient sur le renseignement pour détecter et réagir.

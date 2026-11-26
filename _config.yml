@@ -1,3 +1,45 @@
-title: 
-description: 
-theme: minima
+# ============================================================
+#  CONFIGURATION DU SITE — modifie surtout la partie "author"
+# ============================================================
+
+title: "Adem BenHammadi"
+tagline: "Cybersécurité · Cyber Threat Intelligence"
+description: "Blog et portfolio de Mohamed Adem BenHammadi : articles sur la cybersécurité, la Cyber Threat Intelligence et le renseignement sur les menaces."
+url: "https://garroura.github.io"
+baseurl: ""
+lang: fr
+timezone: Europe/Paris
+
+# Phrase d'accroche affichée sur la page d'accueil
+hero_intro: "Passionné de cybersécurité, je m'intéresse particulièrement à la Cyber Threat Intelligence : comprendre les adversaires pour mieux anticiper les menaces. J'écris ici sur ce que j'apprends."
+
+# ----- Tes informations (laisse vide "" pour masquer un lien) -----
+author:
+  name: "Mohamed Adem BenHammadi"
+  short_name: "Adem"
+  initials: "AB"
+  role: "Cybersécurité & CTI"            # ex : Étudiant en Master Cybersécurité
+  location: ""                           # ex : Paris, France
+  email: ""                              # ex : adem@email.com
+  linkedin: ""                           # ex : https://www.linkedin.com/in/ton-profil
+  github: "https://github.com/Garroura"
+  photo: ""                              # ex : /assets/img/photo.jpg (dépose ta photo dans assets/img)
+  cv: ""                                 # ex : /assets/cv.pdf
+
+# Centres d'intérêt affichés dans le "terminal" de la page d'accueil
+interests: [CTI, OSINT, Threat-Hunting, SOC, Malware-Analysis]
+
+# ----- Réglages techniques (pas besoin de toucher) -----
+permalink: /articles/:year/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

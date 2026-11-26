@@ -1,0 +1,17 @@
+# Ton parcours (formation + expériences), du plus récent au plus ancien.
+# type: formation | experience
+- period: "2025 – aujourd'hui"
+  type: formation
+  title: "Intitulé de ta formation"
+  org: "Nom de l'école / université"
+  text: "Spécialité, matières clés, projets marquants… (à compléter)"
+- period: "2024"
+  type: experience
+  title: "Intitulé du poste / stage"
+  org: "Nom de l'entreprise"
+  text: "Missions principales, outils utilisés, résultats… (à compléter)"
+- period: "2022 – 2024"
+  type: formation
+  title: "Formation précédente"
+  org: "Établissement"
+  text: "(à compléter)"

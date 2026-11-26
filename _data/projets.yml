@@ -1,0 +1,17 @@
+# Tes projets. Supprime les exemples et remplace-les par les tiens.
+# status: terminé | en cours
+- title: "Blog CTI"
+  status: en cours
+  text: "Ce site : des articles pour vulgariser la Cyber Threat Intelligence et partager ma veille."
+  tags: [Jekyll, GitHub Pages, Rédaction]
+  url: "https://github.com/Garroura/garroura.github.io"
+- title: "Nom d'un projet"
+  status: terminé
+  text: "Décris en deux phrases le problème, ce que tu as fait et ce que tu en as appris. (à compléter)"
+  tags: [Python, OSINT]
+  url: ""
+- title: "Nom d'un autre projet"
+  status: terminé
+  text: "Ex : rapport d'analyse d'un groupe APT, lab SOC maison, write-up de CTF… (à compléter)"
+  tags: [MITRE ATT&CK, Rapport]
+  url: ""

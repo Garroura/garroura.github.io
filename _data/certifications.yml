@@ -1,0 +1,12 @@
+# Certifications, MOOC, CTF… Supprime les exemples et mets les tiennes.
+# status: obtenue | en cours
+- name: "Nom de la certification"
+  issuer: "Organisme"
+  year: "2025"
+  status: obtenue
+  url: ""
+- name: "Certification en préparation"
+  issuer: "Organisme"
+  year: "2026"
+  status: en cours
+  url: ""

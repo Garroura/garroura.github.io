@@ -1,0 +1,100 @@
+---
+layout: default
+title: À propos
+permalink: /a-propos/
+description: "Qui je suis, mon parcours, mes compétences et comment me contacter."
+---
+{% comment %}
+  ✏️  Écris ta présentation juste en dessous, en Markdown (entre "capture bio" et "endcapture").
+  Le parcours, les compétences et les certifications se modifient dans le dossier _data/.
+{% endcomment %}
+{% capture bio %}
+Je m'appelle **Mohamed Adem BenHammadi** et je m'intéresse à la cybersécurité, en particulier à la **Cyber Threat Intelligence (CTI)** : comprendre qui sont les adversaires, ce qu'ils cherchent et comment ils opèrent, pour aider les organisations à prendre de meilleures décisions.
+
+*(À compléter : ta situation actuelle — études, poste, alternance —, ce qui t'a amené à la cybersécurité, et ce que tu recherches : stage, alternance, premier emploi…)*
+
+J'ai créé ce blog pour partager ma veille et mes réflexions, et pour montrer qu'il existe en cybersécurité bien d'autres métiers que le monitoring et le pentest.
+{% endcapture %}
+
+<section class="about-hero container">
+  {% include avatar.html large=true %}
+  <div>
+    <p class="eyebrow">// À propos</p>
+    <h1>{{ site.author.name }}</h1>
+    <p class="lead">{{ site.author.role }}{% if site.author.location != "" %} · {{ site.author.location }}{% endif %}</p>
+    <div class="hero-actions">
+      {% if site.author.cv != "" %}<a class="btn btn-primary" href="{{ site.author.cv | relative_url }}" target="_blank">Télécharger mon CV</a>{% endif %}
+      <a class="btn btn-ghost" href="#contact">Me contacter</a>
+    </div>
+  </div>
+</section>
+
+<div class="container about-layout">
+  <aside class="about-toc">
+    <p class="eyebrow">// Sommaire</p>
+    <a href="#qui-suis-je">Qui suis-je ?</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Compétences</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <div class="about-content">
+    <section id="qui-suis-je" class="about-section">
+      <h2>Qui suis-je ?</h2>
+      <div class="prose">{{ bio | markdownify }}</div>
+    </section>
+
+    <section id="parcours" class="about-section">
+      <h2>Parcours</h2>
+      <ol class="timeline">
+        {% for e in site.data.parcours %}
+        <li class="timeline-item">
+          <span class="timeline-dot {{ e.type }}"></span>
+          <p class="timeline-period">{{ e.period }} · <span class="timeline-type">{% if e.type == 'experience' %}Expérience{% else %}Formation{% endif %}</span></p>
+          <h3>{{ e.title }}</h3>
+          <p class="timeline-org">{{ e.org }}</p>
+          <p class="muted">{{ e.text }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <section id="competences" class="about-section">
+      <h2>Compétences</h2>
+      <div class="skills">
+        {% for g in site.data.competences %}
+        <div class="skill-group">
+          <h3>{{ g.category }}</h3>
+          <div class="tags">{% for s in g.items %}<span class="tag tag-solid">{{ s }}</span>{% endfor %}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="certifications" class="about-section">
+      <h2>Certifications & formations</h2>
+      <div class="cert-list">
+        {% for c in site.data.certifications %}
+        <div class="cert">
+          <div>
+            <h3>{% if c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</h3>
+            <p class="muted">{{ c.issuer }} · {{ c.year }}</p>
+          </div>
+          <span class="badge {% if c.status == 'en cours' %}badge-live{% endif %}">{{ c.status }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="contact" class="about-section">
+      <h2>Contact</h2>
+      <p>Une question sur un article, une opportunité de stage ou d'alternance, ou simplement envie d'échanger sur la CTI ? N'hésite pas à me contacter.</p>
+      <div class="contact-links">
+        {% if site.author.email != "" %}<a class="contact-card" href="mailto:{{ site.author.email }}"><span class="contact-label">E-mail</span>{{ site.author.email }}</a>{% endif %}
+        {% if site.author.linkedin != "" %}<a class="contact-card" href="{{ site.author.linkedin }}" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span>Voir mon profil</a>{% endif %}
+        {% if site.author.github != "" %}<a class="contact-card" href="{{ site.author.github }}" target="_blank" rel="noopener"><span class="contact-label">GitHub</span>{{ site.author.github | remove: "https://github.com/" }}</a>{% endif %}
+      </div>
+    </section>
+  </div>
+</div>
