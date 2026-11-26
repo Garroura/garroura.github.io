@@ -11,23 +11,24 @@ lang: fr
 timezone: Europe/Paris
 
 # Phrase d'accroche affichée sur la page d'accueil
-hero_intro: "Passionné de cybersécurité, je m'intéresse particulièrement à la Cyber Threat Intelligence : comprendre les adversaires pour mieux anticiper les menaces. J'écris ici sur ce que j'apprends."
+hero_intro: "Analyste Cyber Threat Intelligence en alternance chez Worldline et étudiant à OTERIA Cyber School. Je m'intéresse à la compréhension des adversaires, à la gestion des vulnérabilités et aux CTF. J'écris ici sur ce que j'apprends."
 
 # ----- Tes informations (laisse vide "" pour masquer un lien) -----
 author:
   name: "Mohamed Adem BenHammadi"
   short_name: "Adem"
   initials: "AB"
-  role: "Cybersécurité & CTI"            # ex : Étudiant en Master Cybersécurité
-  location: ""                           # ex : Paris, France
-  email: ""                              # ex : adem@email.com
-  linkedin: ""                           # ex : https://www.linkedin.com/in/ton-profil
+  role: "Analyste CTI en alternance @ Worldline · Étudiant @ OTERIA"
+  location: "Tours, France"
+  email: "mohamedadem.benhammadi@edu.isetcom.tn"
+  linkedin: "https://www.linkedin.com/in/mohamedadembenhammadi/"
+  tryhackme: "https://tryhackme.com/p/GARROURA"
   github: "https://github.com/Garroura"
   photo: ""                              # ex : /assets/img/photo.jpg (dépose ta photo dans assets/img)
   cv: ""                                 # ex : /assets/cv.pdf
 
 # Centres d'intérêt affichés dans le "terminal" de la page d'accueil
-interests: [CTI, OSINT, Threat-Hunting, SOC, Malware-Analysis]
+interests: [CTI, Vuln-Management, OpenCTI, Android-Pentest, CTF]
 
 # ----- Réglages techniques (pas besoin de toucher) -----
 permalink: /articles/:year/:title/

@@ -1,12 +1,26 @@
-# Certifications, MOOC, CTF… Supprime les exemples et mets les tiennes.
-# status: obtenue | en cours
-- name: "Nom de la certification"
-  issuer: "Organisme"
-  year: "2025"
+# Certifications. Ajoute l'année ("year") et un lien de vérification ("url") si tu veux.
+- name: "eJPT – Junior Penetration Tester"
+  issuer: "INE Security"
+  year: ""
   status: obtenue
   url: ""
-- name: "Certification en préparation"
-  issuer: "Organisme"
-  year: "2026"
-  status: en cours
+- name: "Cyber Threat Intelligence 101"
+  issuer: ""
+  year: ""
+  status: obtenue
+  url: ""
+- name: "CCNA 2 : Switching, Routing, and Wireless Essentials (SRWE)"
+  issuer: "Cisco Networking Academy"
+  year: ""
+  status: obtenue
+  url: ""
+- name: "CCNA : Présentation des réseaux"
+  issuer: "Cisco Networking Academy"
+  year: ""
+  status: obtenue
+  url: ""
+- name: "Introduction to Cybersecurity"
+  issuer: "Cisco Networking Academy"
+  year: ""
+  status: obtenue
   url: ""

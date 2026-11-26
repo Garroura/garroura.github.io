@@ -1,13 +1,13 @@
-# Cartes "Ce qui m'intéresse" de la page d'accueil — modifie librement
+# Cartes "Ce qui m'intéresse" de la page d'accueil
 - icon: "◎"
   title: Cyber Threat Intelligence
-  text: Transformer des données éparses sur les menaces en renseignement utile à la décision.
-- icon: "⌕"
-  title: OSINT
-  text: Collecter et recouper des informations en sources ouvertes sur les acteurs et leurs infrastructures.
-- icon: "⚑"
-  title: Threat Hunting
-  text: Rechercher de façon proactive les traces d'activité malveillante avant qu'elles ne deviennent des incidents.
+  text: Veille, analyse d'indicateurs de compromission et compréhension des adversaires, au quotidien chez Worldline.
 - icon: "⛨"
-  title: Réponse aux incidents
-  text: Comprendre comment SOC, CERT et CSIRT s'appuient sur le renseignement pour détecter et réagir.
+  title: Gestion des vulnérabilités
+  text: Collecter, corréler et prioriser les vulnérabilités à partir de sources comme NVD, CISA KEV ou Exploit-DB.
+- icon: "⚑"
+  title: Sécurité offensive
+  text: Pentest d'applications Android, certification eJPT et goût pour comprendre comment les attaques fonctionnent.
+- icon: "⚐"
+  title: CTF & communauté
+  text: Plusieurs podiums en CTF et hackathons, et l'organisation de compétitions et d'événements cyber.

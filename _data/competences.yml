@@ -1,11 +1,13 @@
-# Tes compétences, regroupées par catégorie — ajoute / retire ce que tu veux
-- category: Renseignement & analyse
-  items: [Cycle du renseignement, OSINT, MITRE ATT&CK, Diamond Model, Rédaction de rapports]
-- category: Sécurité opérationnelle
-  items: [SOC, Analyse de logs, SIEM, Réponse aux incidents]
-- category: Outils
-  items: [MISP, OpenCTI, VirusTotal, Wireshark]
-- category: Technique
-  items: [Linux, Python, Réseaux TCP/IP]
-- category: Langues
-  items: [Français, Anglais]
+# Tes compétences, regroupées par catégorie
+- category: Renseignement & menaces
+  items: [Cyber Threat Intelligence, Threat Assessment, Threat Management, Analyse d'IOC, Veille cyber]
+- category: Défense & réponse
+  items: [Incident Response, SOC, Vulnerability Management, OpenCTI]
+- category: Offensif
+  items: [Pentest Android, Burp Suite, Frida, Jadx, ADB, CTF]
+- category: Développement
+  items: [Python, FastAPI, React, TypeScript, Java, C++]
+- category: Données & infra
+  items: [Elasticsearch, Redis, Docker Compose, Réseaux, Linux]
+- category: Savoir-être
+  items: [Leadership, Communication, Gestion de projet, Travail en équipe]
